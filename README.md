@@ -43,13 +43,10 @@ The dataset contains the following features:
 - Missing Value Analysis
 
 ### 2. Exploratory Data Analysis (EDA)
-- Histograms
 - KDE Plots
 - Boxplots
 - Countplots
 - Scatter Plots
-- Correlation Heatmap
-- Distribution Analysis
 - Outlier Analysis
 
 ### 3. Feature Engineering
