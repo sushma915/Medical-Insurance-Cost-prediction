@@ -195,11 +195,11 @@ The model was evaluated using:
 
 ---
 
-## 📸 Application Preview
+# 🏥 Medical Insurance Cost Prediction
 
-<img width="900" alt="App Screenshot" src="YOUR_SCREENSHOT_HERE">
+🚀 **Live Demo:** https://medical-insurance-cost-prediction-4y8vs7khrugkuvnkzmej2r.streamlit.app/
 
----
+An end-to-end Machine Learning project that predicts medical insurance costs...
 
 ## 🤝 Contributing
 
